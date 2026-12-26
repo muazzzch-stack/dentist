@@ -1,0 +1,29 @@
+# Marlow Dental Studio
+
+> A dental practice in Austin, Texas. Unhurried appointments, modern technology and a team that explains every step. This is a BuildrWeb concept demo, so contact details below are placeholders.
+
+Marlow Dental Studio is based at 1400 Prospect Place, Austin, TX 78703. Phone: (512) 555-0117. Opening hours: Mon to Thu 8am to 7pm, Fri 8am to 5pm, Sat 9am to 2pm. Areas served: Austin, Tarrytown, West Lake Hills.
+
+## Pages
+- [Home](https://dentist.buildrweb.com/): overview of Marlow Dental Studio, services, reviews, common questions and the contact form
+- [Care](https://dentist.buildrweb.com/#care): Checkups, restorations and care for nervous patients
+- [Technology](https://dentist.buildrweb.com/#tech): Digital X-rays and scans explained on screen
+- [Pricing](https://dentist.buildrweb.com/#fees): Starting prices for common treatments
+- [Questions](https://dentist.buildrweb.com/#faq): New patients, nerves, insurance and payment plans
+
+## Services
+- Checkups and cleanings
+- Fillings, crowns and repairs
+- Care for nervous patients
+- Professional whitening
+- Clear aligners
+- Dental implants
+- Emergency appointments
+
+## Common questions
+- Are you accepting new patients? Yes. Your first visit is longer than a routine checkup, so we have time to listen, examine properly and agree a plan with you.
+- I'm nervous about the dentist. Can you help? That's very common, and we see a lot of nervous patients. We go at your pace, explain what we're doing as we do it, and stop whenever you ask.
+- Do you take insurance or offer payment plans? Yes. We work with most PPO dental plans, offer a monthly membership for routine care and can discuss interest-free financing for larger treatment.
+
+## Optional
+- [Robots](https://dentist.buildrweb.com/robots.txt)
